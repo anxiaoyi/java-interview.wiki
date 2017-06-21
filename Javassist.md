@@ -112,6 +112,14 @@ ctClass.addField(ctField);
 - `ShortMemberValue`
 - `StringMemberValue`
 
+### 注意
+
+- **`pool.getCtClass`** 方法传入的是一个 **类的全称限定名**
+
+### 工程
+
+[Github - Javassist](https://github.com/anxiaoyi/java-interview/tree/master/javassist)
+
 ### 参考
 
 - [Getting Started with Javassist](http://jboss-javassist.github.io/javassist/tutorial/tutorial.html)
