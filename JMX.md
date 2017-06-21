@@ -159,3 +159,7 @@ mBeanServer.registerMBean(modelMBean, objectName);
 Commons Modeler 库是 Apache 软件基金会的 Jakarta 项目的一部分，目的是使编写模型 MBean 更加方便。只需要编写一个 mbean 的描述符文件 (一个 XML 文档)，列出想要创建的 MBean 即可。
 
 Commons Modeler makes the process of setting up JMX (Java Management Extensions) MBeans easier by configuring the required meta data using an XML descriptor. In addition, Modeler provides a factory mechanism to create the actual Model MBean instances.
+
+### 参考
+
+- [《深入剖析 Tomcat》]()
