@@ -22,7 +22,7 @@ ButtonLabel_zh_tw
 
 ```java
 ResourceBundle introLabels =
-    ResourceBundle.getBundle("LocalStrings", currentLocale);
+    ResourceBundle.getBundle("com.zk.util.LocalStrings", currentLocale);
 ```
 
 ### 使用 `Maven` 时 `ResourceBundle` 的放置位置
