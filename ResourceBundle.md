@@ -27,7 +27,7 @@ ResourceBundle introLabels =
 
 ### 使用 `Maven` 时 `ResourceBundle` 的放置位置
 
-![](ResourceBundle/17-06-26-11:37:18_622_297.png)
+![](assets/ResourceBundle/17-06-26-11:37:18_622_297.png)
 
 ## native2ascii
 
